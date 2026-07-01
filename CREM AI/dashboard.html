@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Dashboard - CREM IA</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.dashboard{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+.sidebar{background:#1f2937;color:#fff;padding:24px}
+.sidebar h2{margin-bottom:30px}
+.sidebar a{display:block;color:#fff;padding:12px 0;text-decoration:none}
+.content{padding:30px;background:#f5f7fa}
+.top{display:flex;justify-content:space-between;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:30px 0}
+.box{background:#fff;padding:20px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,.08)}
+.chat{background:#fff;padding:20px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,.08)}
+.chat textarea{width:100%;height:120px;margin:15px 0;padding:12px}
+.chat button{padding:12px 20px}
+@media(max-width:900px){.dashboard{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="dashboard">
+<aside class="sidebar">
+<h2>🤖 CREM IA</h2>
+<a href="#">🏠 Tableau de bord</a>
+<a href="#">🤖 Coach IA</a>
+<a href="#">📝 Dictées</a>
+<a href="#">📚 Exercices</a>
+<a href="#">📈 Statistiques</a>
+<a href="#">📜 Historique</a>
+<a href="#">⚙ Paramètres</a>
+</aside>
+<main class="content">
+<div class="top">
+<div><h1>Bonjour Issa 👋</h1><p>Bienvenue sur votre espace de préparation.</p></div>
+<button>➕ Nouvelle dictée</button>
+</div>
+<div class="grid">
+<div class="box"><h3>Moyenne</h3><h2>16/20</h2></div>
+<div class="box"><h3>Dictées</h3><h2>25</h2></div>
+<div class="box"><h3>Progression</h3><h2>82%</h2></div>
+<div class="box"><h3>Série</h3><h2>7 jours</h2></div>
+</div>
+<div class="chat">
+<h2>🤖 Coach IA</h2>
+<p>Bonjour ! Que souhaites-tu travailler aujourd'hui ?</p>
+<textarea placeholder="Tape ton message..."></textarea>
+<button>Envoyer</button>
+</div>
+</main>
+</div>
+</body>
+</html>
